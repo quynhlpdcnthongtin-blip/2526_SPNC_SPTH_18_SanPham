@@ -1,0 +1,122 @@
+body{
+  padding-top: 50px;
+  font-family: Arial;
+  text-align: center;
+  margin-top: 60px;
+
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("../images/bg.png");
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+#score, #play_time{
+  position: fixed;
+  left: 50px;
+  font-size: 20px;
+  color: white;
+  font-size: 30px;
+}
+
+#score{
+  top: 40%;
+}
+
+#play_time{
+  top: 60%;
+}
+
+
+#game{
+  width: 600px;
+  height: 450px;
+  border: 2px solid black;
+  margin: auto;
+  position: relative;
+  overflow: hidden;
+  background-image: url(../images/Backdrop_play.png);
+}
+
+#basket{
+  width: 80px;
+  height: 40px;
+  background-image: url(../images/basket.png);
+  position: absolute;
+  bottom: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.apple{
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  top: 0;
+  background-size: cover;
+  background-position: center;
+
+}
+
+.red{ background-image: url(../images/red.png); }
+.green{ background-image: url(../images/green.png); }
+.yellow{ background-image: url(../images/yellow.png); }
+
+
+#questionBox{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.7);
+  opacity: 0;
+
+  width: 300px;
+  max-height: 80vh;
+  overflow-y: auto;
+
+  background: white;
+  padding: 20px;
+  border: 3px solid #333;
+  border-radius: 10px;
+
+  z-index: 9999;
+  transition: all 0.3s ease;
+}
+
+#questionBox::-webkit-scrollbar {
+  width: 6px;
+}
+
+#questionBox::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+#questionBox.show {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+}
+
+#answers {
+  margin-top: 15px;
+}
+
+#answers button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  font-size: 16px;
+
+  background-color: #f2f2f200;
+  color: #000000;
+  border: 2px solid #333;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#answers button:hover {
+  background-color: #ffd966;
+}

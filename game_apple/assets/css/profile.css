@@ -1,0 +1,101 @@
+body {
+  padding-top: 50px;
+  padding: 20px;
+  background-image: url("../images/bg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+h2 {
+  text-align: center;
+}
+
+.box {
+  background: #f5f5f5;
+  padding: 15px;
+  margin: 20px auto;
+  border-radius: 8px;
+  max-width: 500px;
+  text-align: center;
+}
+
+.box form{
+  margin-bottom: 0;
+}
+
+.password-box{
+  position: relative;
+}
+
+.password-box .toggle{
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background-color: #440000;
+  border: #440000;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  text-align: center;
+}
+
+.box h4{
+  margin: 10px;
+  padding-bottom: 0;
+}
+
+.box button:hover{
+  background: #45a049;
+  transform: scale(1.05);
+}
+.msg {
+  color: green;
+  font-weight: bold;
+}
+.msg {
+  font-weight: bold;
+}
+
+.msg.success {
+  color: green;
+}
+
+.msg.error {
+  color: red;
+}
+
+/* TABLE lịch sử */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background: #440000;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #d9d9d9;
+}

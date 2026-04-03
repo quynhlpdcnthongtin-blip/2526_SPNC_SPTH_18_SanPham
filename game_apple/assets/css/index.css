@@ -1,0 +1,42 @@
+body {
+  padding-top: 200px;
+  background-image: url("../images/bg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center 40px;
+}
+
+.index-box{
+  width: 350px;
+  height: 150px;
+  margin: 50px auto;
+  margin-top: 150px;
+  margin-bottom: 0;
+  padding: 20px;
+  background: #edd2b7;
+  border-color: #440000;
+  border-style: solid;
+  border-width:medium;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  text-align: center;
+
+}
+
+.btn{
+  display: inline-block;
+  width: 300px;
+  padding: 10px;
+  margin: 6px 0;
+  background: #4CAF50;
+  color: yellow;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover{
+  background: #45a049;
+  transform: scale(1.05);
+}

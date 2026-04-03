@@ -1,0 +1,34 @@
+.navbar {
+  background: #edd2b7;
+  color: rgb(152, 11, 11);
+  padding: 10px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 97%;
+  z-index: 1000;
+}
+
+.logo{
+  height: 50px;
+  margin-right: 10px;
+}
+
+.navbar a {
+  width: 80px;
+  background-color: transparent;
+  text-align: center;
+  color: rgb(0, 0, 0);
+  margin-left: 10px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: black;
+  background-color: white;
+}
